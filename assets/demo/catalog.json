@@ -1,0 +1,529 @@
+{
+  "products": [
+    {
+      "id": "food",
+      "name": "Hạt cho mèo",
+      "categoryId": "food",
+      "price": 89000,
+      "stock": 15,
+      "imageUrl": "assets/images/dinpet/products/cat-kibble.jpg",
+      "description": "Thức ăn hạt dành cho mèo.",
+      "sku": "DP-001",
+      "cost": 62000
+    },
+    {
+      "id": "toy",
+      "name": "Đồ chơi cho chó",
+      "categoryId": "accessories",
+      "price": 49000,
+      "stock": 6,
+      "imageUrl": "assets/images/dinpet/products/toy-ball-cutout.webp",
+      "description": "Bóng chơi dành cho chó.",
+      "sku": "DP-002",
+      "cost": 33000
+    },
+    {
+      "id": "dp-03",
+      "name": "Bát inox chống trượt size S",
+      "categoryId": "food",
+      "price": 65000,
+      "stock": 20,
+      "imageUrl": "assets/images/dinpet/products/stainless-steel-bowl-cutout.webp",
+      "description": "Bát ăn inox không gỉ, đáy cao su chống trượt cho chó mèo nhỏ.",
+      "sku": "DP-003",
+      "cost": 42000
+    },
+    {
+      "id": "dp-04",
+      "name": "Bát inox chống trượt size M",
+      "categoryId": "food",
+      "price": 85000,
+      "stock": 18,
+      "imageUrl": "assets/images/dinpet/products/stainless-steel-bowl.webp",
+      "description": "Bát ăn inox dày dặn, dễ vệ sinh, phù hợp mèo lớn và cún cỡ vừa.",
+      "sku": "DP-004",
+      "cost": 56000
+    },
+    {
+      "id": "dp-05",
+      "name": "Bát inox sâu lòng cho chó lớn",
+      "categoryId": "food",
+      "price": 115000,
+      "stock": 12,
+      "imageUrl": "assets/images/dinpet/products/stainless-steel-bowl-inuse.jpg",
+      "description": "Dung tích lớn, giữ nước và hạt sạch sẽ suốt cả ngày.",
+      "sku": "DP-005",
+      "cost": 78000
+    },
+    {
+      "id": "dp-06",
+      "name": "Bát ăn inox đôi cho chó con",
+      "categoryId": "food",
+      "price": 129000,
+      "stock": 22,
+      "imageUrl": "assets/images/dinpet/products/stainless-steel-bowl-cutout.webp",
+      "description": "Thiết kế thấp vừa tầm cổ chó con, dễ vệ sinh và an toàn.",
+      "sku": "DP-006",
+      "cost": 90000
+    },
+    {
+      "id": "dp-07",
+      "name": "Hạt cá hồi dưỡng lông cho mèo 1kg",
+      "categoryId": "food",
+      "price": 145000,
+      "stock": 19,
+      "imageUrl": "assets/images/dinpet/products/cat-kibble.jpg",
+      "description": "Bổ sung Omega-3 giúp lông mèo mềm mượt và giảm rụng.",
+      "sku": "DP-007",
+      "cost": 102000
+    },
+    {
+      "id": "dp-08",
+      "name": "Hạt kiểm soát cân nặng cho mèo",
+      "categoryId": "food",
+      "price": 139000,
+      "stock": 14,
+      "imageUrl": "assets/images/dinpet/products/cat-kibble.jpg",
+      "description": "Công thức ít béo, giàu chất xơ phù hợp mèo nuôi trong nhà.",
+      "sku": "DP-008",
+      "cost": 97000
+    },
+    {
+      "id": "dp-09",
+      "name": "Hạt vị gà rau củ cho chó trưởng thành",
+      "categoryId": "food",
+      "price": 159000,
+      "stock": 16,
+      "imageUrl": "assets/images/dinpet/products/dog-kibble.jpg",
+      "description": "Cân bằng dinh dưỡng hằng ngày cho chó trên 12 tháng tuổi.",
+      "sku": "DP-009",
+      "cost": 112000
+    },
+    {
+      "id": "dp-10",
+      "name": "Pate cá ngừ mềm mịn cho mèo",
+      "categoryId": "food",
+      "price": 29000,
+      "stock": 40,
+      "imageUrl": "assets/images/dinpet/products/cat-pate.jpg",
+      "description": "Hương vị cá ngừ tự nhiên, cấp nước tốt cho bé mèo kén ăn.",
+      "sku": "DP-010",
+      "cost": 19000
+    },
+    {
+      "id": "dp-11",
+      "name": "Súp thưởng gà phô mai cho mèo (gói 4 thanh)",
+      "categoryId": "food",
+      "price": 45000,
+      "stock": 35,
+      "imageUrl": "assets/images/dinpet/products/cat-treats.jpg",
+      "description": "Bánh thưởng dạng kem thơm ngon, dễ tiêu hóa.",
+      "sku": "DP-011",
+      "cost": 30000
+    },
+    {
+      "id": "dp-12",
+      "name": "Bánh thưởng huấn luyện cho chó vị bò",
+      "categoryId": "food",
+      "price": 55000,
+      "stock": 28,
+      "imageUrl": "assets/images/dinpet/products/dog-treats.jpg",
+      "description": "Miếng nhỏ vừa miệng, hỗ trợ thưởng nhanh khi dạy lệnh.",
+      "sku": "DP-012",
+      "cost": 36000
+    },
+    {
+      "id": "dp-13",
+      "name": "Sữa tắm dịu nhẹ cho chó mèo 300ml",
+      "categoryId": "accessories",
+      "price": 119000,
+      "stock": 24,
+      "imageUrl": "assets/images/dinpet/products/pet-shampoo-cutout.webp",
+      "description": "Chiết xuất yến mạch lành tính, khử mùi nhẹ và không cay mắt.",
+      "sku": "DP-013",
+      "cost": 82000
+    },
+    {
+      "id": "dp-14",
+      "name": "Sữa tắm giữ màu lông trắng cho Poodle",
+      "categoryId": "accessories",
+      "price": 149000,
+      "stock": 15,
+      "imageUrl": "assets/images/dinpet/products/pet-shampoo.webp",
+      "description": "Làm sạch sâu, giúp bộ lông trắng sáng và bông mềm lâu hơn.",
+      "sku": "DP-014",
+      "cost": 105000
+    },
+    {
+      "id": "dp-15",
+      "name": "Dầu xả mượt lông hương hoa anh đào",
+      "categoryId": "accessories",
+      "price": 135000,
+      "stock": 17,
+      "imageUrl": "assets/images/dinpet/products/pet-shampoo-inuse.jpg",
+      "description": "Giảm rối lông sau khi tắm, lưu hương dịu nhẹ suốt 48 giờ.",
+      "sku": "DP-015",
+      "cost": 92000
+    },
+    {
+      "id": "dp-16",
+      "name": "Lược chải lông rối có nút đẩy lông",
+      "categoryId": "accessories",
+      "price": 89000,
+      "stock": 25,
+      "imageUrl": "assets/images/dinpet/products/slicker-brush-cutout.webp",
+      "description": "Đầu răng bo tròn êm ái, bấm 1 nút lấy sạch lông rụng.",
+      "sku": "DP-016",
+      "cost": 58000
+    },
+    {
+      "id": "dp-17",
+      "name": "Lược Slicker chuyên dụng cho mèo lông dài",
+      "categoryId": "accessories",
+      "price": 109000,
+      "stock": 14,
+      "imageUrl": "assets/images/dinpet/products/massage-brush.jpg",
+      "description": "Gỡ búi lông hiệu quả, hạn chế bé nuốt phải lông khi liếm.",
+      "sku": "DP-017",
+      "cost": 72000
+    },
+    {
+      "id": "dp-18",
+      "name": "Bàn chải gỡ lông rụng cho chó Shiba/Corgi",
+      "categoryId": "accessories",
+      "price": 125000,
+      "stock": 11,
+      "imageUrl": "assets/images/dinpet/products/slicker-brush-inuse.jpg",
+      "description": "Tay cầm chống trượt, chải sâu lớp lông tơ mùa thay lông.",
+      "sku": "DP-018",
+      "cost": 84000
+    },
+    {
+      "id": "dp-19",
+      "name": "Lược massage silicon khi tắm",
+      "categoryId": "accessories",
+      "price": 59000,
+      "stock": 30,
+      "imageUrl": "assets/images/dinpet/products/silicone-bath-brush.jpg",
+      "description": "Tạo bọt mịn, massage thư giãn da cho chó và mèo.",
+      "sku": "DP-019",
+      "cost": 37000
+    },
+    {
+      "id": "dp-20",
+      "name": "Kềm cắt móng an toàn cho chó mèo",
+      "categoryId": "accessories",
+      "price": 75000,
+      "stock": 22,
+      "imageUrl": "assets/images/dinpet/products/nail-clippers-cutout.webp",
+      "description": "Lưỡi thép sắc bén kèm chốt chặn hạn chế cắt phạm móng.",
+      "sku": "DP-020",
+      "cost": 49000
+    },
+    {
+      "id": "dp-21",
+      "name": "Kềm cắt móng mini cho mèo con",
+      "categoryId": "accessories",
+      "price": 62000,
+      "stock": 20,
+      "imageUrl": "assets/images/dinpet/products/nail-clippers.webp",
+      "description": "Kích thước gọn nhẹ, kiểm soát chuẩn từng đầu móng nhỏ.",
+      "sku": "DP-021",
+      "cost": 40000
+    },
+    {
+      "id": "dp-22",
+      "name": "Bộ cắt & dũa móng tại nhà",
+      "categoryId": "accessories",
+      "price": 98000,
+      "stock": 13,
+      "imageUrl": "assets/images/dinpet/products/nail-clippers-inuse.jpg",
+      "description": "Gồm kềm thép không gỉ và thanh dũa bo tròn cạnh móng.",
+      "sku": "DP-022",
+      "cost": 65000
+    },
+    {
+      "id": "dp-23",
+      "name": "Dây dắt chó phản quang bản 1.5cm",
+      "categoryId": "accessories",
+      "price": 95000,
+      "stock": 18,
+      "imageUrl": "assets/images/dinpet/products/pet-leash-cutout.webp",
+      "description": "Dệt sợi phản quang an toàn khi dắt bé đi dạo buổi tối.",
+      "sku": "DP-023",
+      "cost": 62000
+    },
+    {
+      "id": "dp-24",
+      "name": "Dây dắt kèm vòng cổ cho mèo đi dạo",
+      "categoryId": "accessories",
+      "price": 89000,
+      "stock": 16,
+      "imageUrl": "assets/images/dinpet/products/pet-leash.webp",
+      "description": "Vải mềm thoáng khí, khóa bấm chắc chắn dễ điều chỉnh.",
+      "sku": "DP-024",
+      "cost": 59000
+    },
+    {
+      "id": "dp-25",
+      "name": "Dây dắt chịu lực cho chó cỡ lớn",
+      "categoryId": "accessories",
+      "price": 139000,
+      "stock": 10,
+      "imageUrl": "assets/images/dinpet/products/pet-leash-inuse.jpg",
+      "description": "Móc khóa hợp kim xoay 360 độ, tay cầm lót mút êm.",
+      "sku": "DP-025",
+      "cost": 92000
+    },
+    {
+      "id": "dp-26",
+      "name": "Bóng gai cao su massage răng cho chó",
+      "categoryId": "accessories",
+      "price": 59000,
+      "stock": 26,
+      "imageUrl": "assets/images/dinpet/products/toy-ball.webp",
+      "description": "Chất liệu cao su đàn hồi, hỗ trợ làm sạch mảng bám khi gặm.",
+      "sku": "DP-026",
+      "cost": 38000
+    },
+    {
+      "id": "dp-27",
+      "name": "Bóng lăn phát tiếng cho chó năng động",
+      "categoryId": "accessories",
+      "price": 72000,
+      "stock": 15,
+      "imageUrl": "assets/images/dinpet/products/toy-ball-inuse.jpg",
+      "description": "Kích thích vận động mỗi ngày, giảm căng thẳng khi ở nhà.",
+      "sku": "DP-027",
+      "cost": 47000
+    },
+    {
+      "id": "dp-28",
+      "name": "Cần câu mèo lông vũ chuông reo",
+      "categoryId": "accessories",
+      "price": 45000,
+      "stock": 30,
+      "imageUrl": "assets/images/dinpet/products/cat-teaser.jpg",
+      "description": "Tạo phản xạ săn mồi tự nhiên, tăng tương tác chủ và mèo.",
+      "sku": "DP-028",
+      "cost": 28000
+    },
+    {
+      "id": "dp-29",
+      "name": "Combo 2 cần câu mèo thay đầu",
+      "categoryId": "accessories",
+      "price": 79000,
+      "stock": 17,
+      "imageUrl": "assets/images/dinpet/products/cat-teaser-inuse.jpg",
+      "description": "Kèm 4 đầu lông vũ dễ thay đổi để bé chơi hoài không chán.",
+      "sku": "DP-029",
+      "cost": 51000
+    },
+    {
+      "id": "dp-30",
+      "name": "Bàn cào móng carton hình sofa cho mèo",
+      "categoryId": "accessories",
+      "price": 129000,
+      "stock": 14,
+      "imageUrl": "assets/images/dinpet/products/cardboard-cat-scratcher.jpg",
+      "description": "Giấy carton nén dày, bảo vệ ghế sofa và nội thất trong nhà.",
+      "sku": "DP-030",
+      "cost": 86000
+    },
+    {
+      "id": "dp-31",
+      "name": "Khăn ướt vệ sinh tai cho chó mèo (80 tờ)",
+      "categoryId": "accessories",
+      "price": 68000,
+      "stock": 28,
+      "imageUrl": "assets/images/dinpet/products/ear-wipes-inuse.jpg",
+      "description": "Không cồn, dịu nhẹ, lau sạch ráy tai và bụi bẩn hằng ngày.",
+      "sku": "DP-031",
+      "cost": 44000
+    },
+    {
+      "id": "dp-32",
+      "name": "Khăn lau mắt tai tinh chất cúc la mã",
+      "categoryId": "accessories",
+      "price": 79000,
+      "stock": 21,
+      "imageUrl": "assets/images/dinpet/products/ear-wipes-inuse.jpg",
+      "description": "Hạn chế vệt ố vùng mắt cho Poodle, Bichon và mèo Ba Tư.",
+      "sku": "DP-032",
+      "cost": 52000
+    },
+    {
+      "id": "dp-33",
+      "name": "Xịt khử mùi sinh học cho khay cát & ổ ngủ",
+      "categoryId": "accessories",
+      "price": 99000,
+      "stock": 23,
+      "imageUrl": "assets/images/dinpet/products/odor-spray.jpg",
+      "description": "Trung hòa mùi hôi nhanh, an toàn nếu thú cưng vô tình liếm.",
+      "sku": "DP-033",
+      "cost": 66000
+    },
+    {
+      "id": "dp-34",
+      "name": "Xịt thơm lông dưỡng ẩm hương phấn em bé",
+      "categoryId": "accessories",
+      "price": 115000,
+      "stock": 16,
+      "imageUrl": "assets/images/dinpet/products/odor-spray-inuse.jpg",
+      "description": "Khử mùi giữa hai lần tắm, giúp lông thơm mát dễ chịu.",
+      "sku": "DP-034",
+      "cost": 76000
+    },
+    {
+      "id": "dp-35",
+      "name": "Ổ nệm tròn êm ái cho chó mèo size M",
+      "categoryId": "accessories",
+      "price": 249000,
+      "stock": 9,
+      "imageUrl": "assets/images/dinpet/products/pet-bed.jpg",
+      "description": "Vải nhung mềm, lõi bông đàn hồi cao, giữ ấm tốt.",
+      "sku": "DP-035",
+      "cost": 168000
+    },
+    {
+      "id": "dp-36",
+      "name": "Balo/Lồng vận chuyển chó mèo thoáng khí",
+      "categoryId": "accessories",
+      "price": 329000,
+      "stock": 8,
+      "imageUrl": "assets/images/dinpet/products/pet-carrier.jpg",
+      "description": "Nhiều khe thoáng, khóa an toàn khi đưa bé đi spa hoặc khám.",
+      "sku": "DP-036",
+      "cost": 225000
+    },
+    {
+      "id": "dp-37",
+      "name": "Túi vận chuyển du lịch cho mèo dưới 7kg",
+      "categoryId": "accessories",
+      "price": 289000,
+      "stock": 10,
+      "imageUrl": "assets/images/dinpet/products/pet-carrier-inuse.jpg",
+      "description": "Có quai đeo vai êm và tấm lót đáy tháo rời dễ giặt.",
+      "sku": "DP-037",
+      "cost": 196000
+    },
+    {
+      "id": "dp-38",
+      "name": "Áo hoodie nỉ mềm cho chó mèo size S",
+      "categoryId": "accessories",
+      "price": 139000,
+      "stock": 15,
+      "imageUrl": "assets/images/dinpet/products/pet-hoodie.jpg",
+      "description": "Co giãn nhẹ, giữ ấm cho bé khi thời tiết se lạnh hoặc đi spa.",
+      "sku": "DP-038",
+      "cost": 92000
+    },
+    {
+      "id": "dp-39",
+      "name": "Áo hoodie cotton thoáng cho chó size M",
+      "categoryId": "accessories",
+      "price": 149000,
+      "stock": 12,
+      "imageUrl": "assets/images/dinpet/products/pet-hoodie-inuse.jpg",
+      "description": "Form ôm gọn không vướng chân, dễ mặc và giặt nhanh.",
+      "sku": "DP-039",
+      "cost": 98000
+    },
+    {
+      "id": "dp-40",
+      "name": "Bộ chăm sóc Spa tại nhà 4 món",
+      "categoryId": "accessories",
+      "price": 279000,
+      "stock": 11,
+      "imageUrl": "assets/images/dinpet/products/spa-kit.jpg",
+      "description": "Trọn bộ sữa tắm, lược chải, kềm móng và khăn lau tai tiện lợi.",
+      "sku": "DP-040",
+      "cost": 190000
+    },
+    {
+      "id": "dp-41",
+      "name": "Bàn cào móng carton mini cho mèo",
+      "categoryId": "accessories",
+      "price": 42000,
+      "stock": 30,
+      "imageUrl": "assets/images/dinpet/products/cardboard-cat-scratcher.jpg",
+      "description": "Bàn cào móng nhỏ gọn, giúp mèo xả stress và bảo vệ đồ đạc.",
+      "sku": "DP-041",
+      "cost": 27000
+    },
+    {
+      "id": "dp-42",
+      "name": "Set 2 bát ăn đôi inox kèm khay chống tràn",
+      "categoryId": "food",
+      "price": 165000,
+      "stock": 13,
+      "imageUrl": "assets/images/dinpet/products/stainless-steel-bowl.webp",
+      "description": "Một ngăn hạt, một ngăn nước sạch, gọn gàng và dễ lau chùi.",
+      "sku": "DP-042",
+      "cost": 112000
+    }
+  ],
+  "categories": [
+    {
+      "id": "food",
+      "name": "Thức ăn"
+    },
+    {
+      "id": "accessories",
+      "name": "Phụ kiện"
+    }
+  ],
+  "variants": {
+    "food": {
+      "food-sm": {
+        "label": "Gói 500g",
+        "suffix": "500G",
+        "price": 89000,
+        "stock": 10
+      },
+      "food-lg": {
+        "label": "Gói 1.5kg",
+        "suffix": "1500G",
+        "price": 184000,
+        "stock": 5
+      }
+    },
+    "toy": {
+      "toy-std": {
+        "label": "Tiêu chuẩn",
+        "suffix": "STD",
+        "price": 49000,
+        "stock": 6
+      },
+      "toy-pro": {
+        "label": "Cỡ lớn",
+        "suffix": "LG",
+        "price": 74000,
+        "stock": 5
+      }
+    }
+  },
+  "services": [
+    {
+      "id": "wash",
+      "name": "Tắm và sấy",
+      "price": 120000,
+      "durationMinutes": 60,
+      "imageUrl": "assets/images/dinpet/services/featured-1.jpg"
+    },
+    {
+      "id": "trim",
+      "name": "Cắt tỉa lông",
+      "price": 160000,
+      "durationMinutes": 60,
+      "imageUrl": "assets/images/dinpet/services/featured-2.jpg"
+    },
+    {
+      "id": "nails",
+      "name": "Cắt móng",
+      "price": 40000,
+      "durationMinutes": 30,
+      "imageUrl": "assets/images/dinpet/services/featured-3.jpg"
+    }
+  ]
+}
